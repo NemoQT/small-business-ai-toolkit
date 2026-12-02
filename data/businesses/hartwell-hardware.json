@@ -1,0 +1,65 @@
+{
+  "id": "hartwell-hardware",
+  "name": "Hartwell Hardware",
+  "fictional": true,
+  "type": "retail",
+  "typeLabel": "Independent hardware store",
+  "description": "An independent hardware store with a repair counter, paint mixing and local delivery.",
+  "address": "301 Main Street, Wrenfield, NJ",
+  "serviceArea": "in-store, plus local delivery within 10 miles",
+  "phone": "732-555-0160",
+  "email": "counter.hartwell@example.com",
+  "hours": {
+    "mon": { "open": "07:30", "close": "19:00" },
+    "tue": { "open": "07:30", "close": "19:00" },
+    "wed": { "open": "07:30", "close": "19:00" },
+    "thu": { "open": "07:30", "close": "19:00" },
+    "fri": { "open": "07:30", "close": "19:00" },
+    "sat": { "open": "07:30", "close": "19:00" },
+    "sun": { "open": "09:00", "close": "16:00" }
+  },
+  "hoursNote": "The repair counter closes 30 minutes before the store.",
+  "booking": {
+    "method": "Call the counter at 732-555-0160 or stop in. For delivery, call with your list and address and we'll give you a delivery day.",
+    "confirmation": "Repairs, special orders and deliveries are confirmed by phone."
+  },
+  "emergency": { "offered": false },
+  "services": [
+    { "id": "key-cutting", "name": "Key cutting", "price": 3, "priceType": "from", "unit": "per key", "durationMinutes": 5, "description": "House, padlock and mailbox keys cut while you wait.", "keywords": ["key", "keys", "key cutting", "copy a key", "duplicate key", "spare key"] },
+    { "id": "screen-repair", "name": "Window screen repair", "price": 25, "priceType": "from", "description": "Rescreening of window and door screens, usually ready in 2 days.", "keywords": ["screen", "screens", "window screen", "screen repair", "rescreen"] },
+    { "id": "glass-cutting", "name": "Glass cutting", "priceType": "quote", "priceNote": "based on size; bring your measurements", "description": "Single-pane glass cut to size for frames and windows.", "keywords": ["glass", "glass cut", "window glass", "pane"] },
+    { "id": "paint-matching", "name": "Paint color matching", "priceType": "free", "description": "Bring a sample and we'll match it; you only pay for the paint.", "keywords": ["paint match", "color match", "match paint", "match the color", "paint matching"] },
+    { "id": "propane-exchange", "name": "Propane tank exchange", "price": 24, "priceType": "fixed", "description": "Swap an empty 20 lb grill tank for a full one.", "keywords": ["propane", "propane tank", "tank exchange"] },
+    { "id": "knife-sharpening", "name": "Knife sharpening", "price": 5, "priceType": "fixed", "unit": "per blade", "description": "Kitchen and garden blades, usually ready the next day.", "keywords": ["sharpen", "sharpening", "knife", "knives", "blade", "blades"] },
+    { "id": "mower-tune-up", "name": "Lawn mower tune-up", "price": 79, "priceType": "fixed", "description": "Oil, plug, filter, blade sharpening and a test run for walk-behind mowers.", "keywords": ["mower", "lawn mower", "lawnmower", "small engine"] },
+    { "id": "snow-blower-tune-up", "name": "Snow blower tune-up", "price": 89, "priceType": "fixed", "description": "Oil, plug, belts check and a test run for single-stage and two-stage blowers.", "keywords": ["snow blower", "snowblower", "snow thrower"] },
+    { "id": "delivery", "name": "Local delivery (within 10 miles)", "price": 15, "priceType": "fixed", "description": "Next-day delivery for orders placed by 3 PM.", "keywords": ["deliver", "delivery", "drop off"] },
+    { "id": "special-order", "name": "Special orders", "priceType": "quote", "priceNote": "confirmed when we place the order", "description": "Items we don't stock, ordered from our suppliers.", "keywords": ["special order", "order in", "can you order", "out of stock"] }
+  ],
+  "policies": {
+    "refunds": "Unused items with a receipt can be returned within 30 days for a refund to the original payment method. Mixed paint, cut keys, cut glass and cut-to-length materials are final sale.",
+    "cancellation": "Special orders can be cancelled within 48 hours of ordering for a full refund. After that, a 15% restocking fee may apply.",
+    "pickups": "Repairs and special orders are held for pickup for 30 days."
+  },
+  "payment": "Cards, tap-to-pay, cash and local business accounts.",
+  "faqs": [
+    { "q": "Do you rent tools?", "a": "We rent a small set of tools: a carpet cleaner, a tile saw and a post-hole digger. Call the counter to check which are in.", "keywords": ["rent", "rental", "rentals", "carpet cleaner", "tile saw"] },
+    { "q": "Do you carry a specific item?", "a": "Call or message us with the item and size, and someone will check the shelf. If we don't stock it, we can usually special order it.", "keywords": ["carry", "in stock", "do you have", "stock"] },
+    { "q": "Can you mix paint?", "a": "We mix interior and exterior paint in-store, and color matching is free.", "keywords": ["paint", "mix paint"] },
+    { "q": "Can you cut car keys?", "a": "We cut standard house, padlock and mailbox keys. We can't program car keys that have chips.", "keywords": ["car key", "car keys", "fob"] },
+    { "q": "Do you deliver?", "a": "We deliver within 10 miles for $15. Orders placed by 3 PM go out the next day.", "keywords": ["deliver", "delivery"] }
+  ],
+  "tone": {
+    "voice": "Practical, neighborly and knowledgeable.",
+    "avoid": ["Electrical or gas safety advice beyond recommending a licensed professional", "Promising stock before someone checks the shelf"],
+    "signOff": "Thanks,\nThe Hartwell Hardware counter team"
+  },
+  "hiring": "We hire part-time counter staff, especially for weekends. Stop in and ask for the owner, or send a short note about yourself.",
+  "staff": { "owner": "Walt", "team": ["Jess", "Andre"] },
+  "marketing": {
+    "channels": ["facebook", "google-business-profile", "email", "instagram"],
+    "audience": "Homeowners, renters and local contractors in Wrenfield",
+    "highlights": ["Keys cut while you wait", "Free paint color matching", "Local delivery within 10 miles"],
+    "postingDays": ["mon", "thu", "sat"]
+  }
+}

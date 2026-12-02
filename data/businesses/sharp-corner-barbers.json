@@ -1,0 +1,65 @@
+{
+  "id": "sharp-corner-barbers",
+  "name": "Sharp Corner Barbers",
+  "fictional": true,
+  "type": "barbershop",
+  "typeLabel": "Barbershop",
+  "description": "A four-chair barbershop that takes walk-ins and appointments, open on Sundays.",
+  "address": "7 Corner Square, Wrenfield, NJ",
+  "serviceArea": "in-shop only",
+  "phone": "732-555-0120",
+  "email": "sharpcorner@example.com",
+  "hours": {
+    "mon": null,
+    "tue": { "open": "09:00", "close": "19:00" },
+    "wed": { "open": "09:00", "close": "19:00" },
+    "thu": { "open": "09:00", "close": "19:00" },
+    "fri": { "open": "09:00", "close": "19:00" },
+    "sat": { "open": "08:00", "close": "16:00" },
+    "sun": { "open": "10:00", "close": "14:00" }
+  },
+  "hoursNote": "The last walk-in is taken 30 minutes before closing.",
+  "booking": {
+    "method": "Walk in any time we're open, or book a chair online or by calling 732-555-0120. Appointments get priority.",
+    "confirmation": "Online bookings get an automatic confirmation from the booking system."
+  },
+  "emergency": { "offered": false },
+  "services": [
+    { "id": "classic-cut", "name": "Classic haircut", "price": 32, "priceType": "fixed", "durationMinutes": 30, "description": "Scissor or clipper cut, finished with a neck shave.", "keywords": ["haircut", "hair cut", "classic cut", "trim", "cut"] },
+    { "id": "skin-fade", "name": "Skin fade", "price": 38, "priceType": "fixed", "durationMinutes": 40, "description": "Fade blended down to the skin, any height.", "keywords": ["fade", "skin fade", "taper", "low fade", "high fade", "mid fade"] },
+    { "id": "buzz-cut", "name": "Buzz cut", "price": 22, "priceType": "fixed", "durationMinutes": 20, "description": "One guard all over.", "keywords": ["buzz", "buzz cut", "clippers all over"] },
+    { "id": "beard-trim", "name": "Beard trim", "price": 18, "priceType": "fixed", "durationMinutes": 20, "description": "Shape, trim and line-up for the beard.", "keywords": ["beard", "beard trim"] },
+    { "id": "cut-and-beard", "name": "Haircut and beard", "price": 48, "priceType": "fixed", "durationMinutes": 50, "description": "Any haircut plus a full beard trim.", "keywords": ["haircut and beard", "cut and beard", "haircut and beard combo", "combo"] },
+    { "id": "hot-towel-shave", "name": "Hot towel shave", "price": 35, "priceType": "fixed", "durationMinutes": 35, "description": "Straight-razor shave with hot towels.", "keywords": ["shave", "hot towel", "straight razor"] },
+    { "id": "kids-cut", "name": "Kids cut (10 and under)", "price": 25, "priceType": "fixed", "durationMinutes": 25, "description": "Any cut for kids 10 and under.", "keywords": ["kids cut", "kids haircut", "haircut for my son", "cut for my son", "my sons haircut"] },
+    { "id": "senior-cut", "name": "Senior cut (65 and over)", "price": 26, "priceType": "fixed", "durationMinutes": 30, "description": "Classic haircut for clients 65 and over.", "keywords": ["senior", "seniors"] },
+    { "id": "line-up", "name": "Line-up", "price": 15, "priceType": "fixed", "durationMinutes": 15, "description": "Edge-up of the hairline between cuts.", "keywords": ["line up", "line-up", "lineup", "edge up", "shape up"] }
+  ],
+  "policies": {
+    "cancellation": "Cancel or move your appointment at least 2 hours ahead so someone else can take the chair. After two missed appointments without notice, we'll ask you to come in as a walk-in.",
+    "lateArrival": "We hold your chair for 10 minutes. After that, we'll fit you in when the next barber is free.",
+    "refunds": "We don't refund haircuts, but if something isn't right, come back within 5 days and we'll fix it at no charge.",
+    "walkIns": "Walk-ins are welcome. Clients with appointments are seen first."
+  },
+  "payment": "Cards, tap-to-pay and cash.",
+  "faqs": [
+    { "q": "Do you take walk-ins?", "a": "Walk-ins are welcome any time we're open. Clients with appointments are seen first, so weekday mornings usually have the shortest wait.", "keywords": ["walk in", "walk-in", "walk-ins", "walkin", "wait"] },
+    { "q": "How often should I get a fade?", "a": "Most clients come back every 2 to 3 weeks to keep a fade sharp.", "keywords": ["how often", "how long does a fade last"] },
+    { "q": "Where do I park?", "a": "There's free 2-hour parking around Corner Square.", "keywords": ["park", "parking"] },
+    { "q": "Do you cut kids' hair?", "a": "We cut kids' hair too: a kids cut (10 and under) is $25.", "keywords": ["kids", "child", "children"] },
+    { "q": "Do you do designs?", "a": "Simple razor designs are included with any cut. Ask your barber at the start of the cut.", "keywords": ["design", "designs", "part", "hair art"] }
+  ],
+  "tone": {
+    "voice": "Friendly, direct and relaxed, but still professional.",
+    "avoid": ["Slang that could read as rude", "Emojis in replies", "Guaranteeing a specific barber"],
+    "signOff": "See you soon,\nSharp Corner Barbers"
+  },
+  "hiring": "We have chair space for licensed barbers. Send a short note about your experience and a few photos of your work, and we'll set up a trial cut with the owner.",
+  "staff": { "owner": "Marcus", "team": ["Dee", "Luis", "Sam"] },
+  "marketing": {
+    "channels": ["instagram", "google-business-profile", "facebook"],
+    "audience": "Students, commuters and families in Wrenfield",
+    "highlights": ["Walk-ins welcome", "Open Sundays 10 AM to 2 PM", "Hot towel shaves"],
+    "postingDays": ["tue", "thu", "sat"]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "businessId": "brightline-hair-studio",
+  "fictional": true,
+  "note": "Fictional sample messages. Names are invented first names; contact details use example.com and 555-01xx numbers.",
+  "messages": [
+    { "id": "bl-01", "receivedAt": "2026-11-30T19:42", "channel": "Website form", "from": { "name": "Jordan", "contact": "jordan.p@example.com" }, "text": "Hi! I'd like to book a women's haircut and a gloss for Saturday afternoon if you have anything. My number is 732-555-0187 if it's easier to text. Thanks, Jordan" },
+    { "id": "bl-02", "receivedAt": "2026-11-30T21:15", "channel": "Instagram message", "from": { "name": "Casey" }, "text": "How much is balayage for long hair? Saw your post last week and love the color." },
+    { "id": "bl-03", "receivedAt": "2026-12-01T07:50", "channel": "Email", "from": { "name": "Morgan", "contact": "morgan.l@example.com" }, "text": "I had highlights done last Thursday and the color came out uneven and brassy. I'm really disappointed. I paid $190 plus tip and I'd like a refund or for someone to fix it." },
+    { "id": "bl-04", "receivedAt": "2026-12-01T08:05", "channel": "Google Business Profile", "from": { "name": "Riley" }, "text": "Are you open on Mondays? And where do I park?" },
+    { "id": "bl-05", "receivedAt": "2026-12-01T08:40", "channel": "Voicemail transcript", "from": { "name": "Avery", "contact": "732-555-0164" }, "text": "Hi, this is Avery. I have an appointment Thursday at 4 with Maya but I can't make it. Can I reschedule to next week? Call me back at 732-555-0164." },
+    { "id": "bl-06", "receivedAt": "2026-12-01T09:02", "channel": "Email", "from": { "name": "Taylor", "contact": "taylor.k@example.com" }, "text": "Hello, I'm a licensed cosmetologist with 4 years of experience and I'm looking for a chair. Are you hiring? I can send my resume." },
+    { "id": "bl-07", "receivedAt": "2026-12-01T09:10", "channel": "Email", "from": { "name": null, "contact": "offers@example.com" }, "text": "Dear business owner, we can get your salon to the first page of Google in 30 days. Guaranteed results! Click here to claim your free audit: https://example.com/free-audit" },
+    { "id": "bl-08", "receivedAt": "2026-12-01T09:20", "channel": "Website form", "from": { "name": "Jamie", "contact": "jamie.r@example.com" }, "text": "My daughter had a reaction to box dye last year (itchy scalp and some swelling). She's 16. Is it safe for her to get her hair colored with you?" }
+  ]
+}

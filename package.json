@@ -1,0 +1,26 @@
+{
+  "name": "small-business-ai-toolkit",
+  "version": "0.1.0",
+  "description": "Draft replies, follow-ups and marketing posts for small service businesses, with human approval and privacy redaction built in. A demonstration with fictional data.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Diego Jimenez Hueso <hello@nemogrowth.com> (https://nemogrowth.com)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NemoQT/small-business-ai-toolkit.git"
+  },
+  "homepage": "https://nemoqt.github.io/small-business-ai-toolkit/",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "sbt": "bin/sbt.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node bin/sbt.js demo",
+    "start": "node scripts/serve.js",
+    "examples": "node scripts/generate-examples.js"
+  },
+  "private": true
+}

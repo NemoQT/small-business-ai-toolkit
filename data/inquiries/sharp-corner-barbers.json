@@ -1,0 +1,14 @@
+{
+  "businessId": "sharp-corner-barbers",
+  "fictional": true,
+  "note": "Fictional sample messages. Names are invented first names; contact details use example.com and 555-01xx numbers.",
+  "messages": [
+    { "id": "sc-01", "receivedAt": "2026-11-30T18:10", "channel": "Instagram message", "from": { "name": "Devon" }, "text": "Can I get a skin fade Saturday morning? Around 10?" },
+    { "id": "sc-02", "receivedAt": "2026-11-30T20:30", "channel": "Google Business Profile", "from": { "name": "Ali" }, "text": "How much is a haircut and beard combo?" },
+    { "id": "sc-03", "receivedAt": "2026-12-01T07:05", "channel": "Text message", "from": { "name": "Chris", "contact": "732-555-0177" }, "text": "You guys open Mondays?" },
+    { "id": "sc-04", "receivedAt": "2026-12-01T08:15", "channel": "Email", "from": { "name": "Jordan", "contact": "jordan.w@example.com" }, "text": "Got a fade yesterday and it's uneven on one side. Not happy, it's for my wedding photos this weekend." },
+    { "id": "sc-05", "receivedAt": "2026-12-01T09:05", "channel": "Text message", "from": { "name": "Mateo", "contact": "732-555-0158" }, "text": "Running late, be there in 20 min for my 9:30. Sorry! - Mateo" },
+    { "id": "sc-06", "receivedAt": "2026-12-01T09:12", "channel": "Instagram message", "from": { "name": "Kai" }, "text": "Hey, do you have a chair open for a licensed barber? Booth rental or commission?" },
+    { "id": "sc-07", "receivedAt": "2026-12-01T09:25", "channel": "Email", "from": { "name": "Robin", "contact": "robin.d@example.com" }, "text": "My barber nicked my ear with the clippers on Saturday and it bled a lot. It's still sore." }
+  ]
+}

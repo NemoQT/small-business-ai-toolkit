@@ -1,0 +1,67 @@
+{
+  "id": "lantern-nail-lounge",
+  "name": "Lantern Nail Lounge",
+  "fictional": true,
+  "type": "nail-salon",
+  "typeLabel": "Nail salon",
+  "description": "A calm eight-station nail salon offering manicures, pedicures, gel, acrylic and nail art.",
+  "address": "15 Willow Avenue, Wrenfield, NJ",
+  "serviceArea": "in-salon only",
+  "phone": "732-555-0150",
+  "email": "lantern@example.com",
+  "hours": {
+    "mon": { "open": "10:00", "close": "19:00" },
+    "tue": { "open": "10:00", "close": "19:00" },
+    "wed": { "open": "10:00", "close": "19:00" },
+    "thu": { "open": "10:00", "close": "19:00" },
+    "fri": { "open": "10:00", "close": "20:00" },
+    "sat": { "open": "10:00", "close": "19:00" },
+    "sun": { "open": "11:00", "close": "17:00" }
+  },
+  "hoursNote": "We take the last pedicure 45 minutes before closing.",
+  "booking": {
+    "method": "Book online, call us at 732-555-0150, or walk in if a station is free.",
+    "confirmation": "We send a confirmation text the day before your appointment."
+  },
+  "emergency": { "offered": false },
+  "services": [
+    { "id": "classic-manicure", "name": "Classic manicure", "price": 25, "priceType": "fixed", "durationMinutes": 30, "description": "Shape, cuticle care, massage and regular polish.", "keywords": ["manicure", "mani", "classic manicure"] },
+    { "id": "gel-manicure", "name": "Gel manicure", "price": 40, "priceType": "fixed", "durationMinutes": 45, "description": "Shape, cuticle care and gel polish.", "keywords": ["gel manicure", "gel mani", "gel", "gel nails"] },
+    { "id": "classic-pedicure", "name": "Classic pedicure", "price": 38, "priceType": "fixed", "durationMinutes": 40, "description": "Soak, shape, cuticle care, scrub and regular polish.", "keywords": ["pedicure", "pedi", "classic pedicure"] },
+    { "id": "spa-pedicure", "name": "Spa pedicure", "price": 55, "priceType": "fixed", "durationMinutes": 60, "description": "Classic pedicure plus mask, hot towels and a longer massage.", "keywords": ["spa pedicure", "spa pedi", "deluxe pedicure"] },
+    { "id": "gel-removal", "name": "Gel removal", "price": 10, "priceType": "fixed", "durationMinutes": 15, "description": "Gentle soak-off removal.", "keywords": ["removal", "remove gel", "soak off", "soak-off"] },
+    { "id": "acrylic-full-set", "name": "Acrylic full set", "price": 50, "priceType": "from", "durationMinutes": 75, "description": "Full set of acrylic extensions with polish.", "keywords": ["acrylic", "acrylics", "full set", "acrylic full set", "extensions"] },
+    { "id": "acrylic-fill", "name": "Acrylic fill", "price": 35, "priceType": "from", "durationMinutes": 50, "description": "Fill for existing acrylics, within 3 weeks of the set.", "keywords": ["fill", "fills", "refill", "acrylic fill"] },
+    { "id": "dip-powder", "name": "Dip powder manicure", "price": 45, "priceType": "fixed", "durationMinutes": 50, "description": "Dip powder color on natural nails.", "keywords": ["dip", "dip powder", "powder nails"] },
+    { "id": "nail-art", "name": "Nail art", "price": 5, "priceType": "from", "unit": "per nail", "durationMinutes": 15, "description": "Hand-painted designs, chrome and gems.", "keywords": ["nail art", "design", "designs", "chrome", "gems"] },
+    { "id": "paraffin", "name": "Paraffin add-on", "price": 10, "priceType": "fixed", "durationMinutes": 10, "description": "Warm paraffin treatment for hands or feet.", "keywords": ["paraffin", "wax treatment"] }
+  ],
+  "policies": {
+    "cancellation": "Please give 12 hours' notice to cancel or reschedule so we can offer the time to someone else.",
+    "lateArrival": "We can wait 10 minutes. After that we may need to shorten your service or rebook you.",
+    "refunds": "We don't refund services, but if a nail chips or lifts within 5 days, come back and we'll fix it at no charge.",
+    "health": "For everyone's safety, we can't work on nails or skin that show signs of infection. Please see a doctor first and book once it has healed.",
+    "allergies": "Tell us about any allergies or past reactions to acrylic or gel products before your appointment."
+  },
+  "payment": "Cards, tap-to-pay and cash. Tips can be added to a card payment.",
+  "faqs": [
+    { "q": "Do you take walk-ins?", "a": "We take walk-ins when a station is free. Weekday mornings are usually the quietest; calling ahead is the best way to check.", "keywords": ["walk in", "walk-in", "walk-ins", "walkin"] },
+    { "q": "How long does gel polish last?", "a": "Usually 2 to 3 weeks, depending on how fast your nails grow and how you use your hands.", "keywords": ["how long", "last", "lasts"] },
+    { "q": "How do you clean your tools?", "a": "Metal tools are cleaned and sterilized between clients, and files and buffers are single-use.", "keywords": ["clean", "sanitary", "sterilize", "sterilized", "hygiene"] },
+    { "q": "Do you sell gift cards?", "a": "Gift cards are available in any amount at the front desk or by phone.", "keywords": ["gift card", "gift cards", "gift certificate"] },
+    { "q": "Where do I park?", "a": "There's free parking in the shared lot in front of the salon.", "keywords": ["park", "parking"] }
+  ],
+  "tone": {
+    "voice": "Calm, friendly and polished.",
+    "avoid": ["Medical advice about nails or skin", "Emojis", "Promising a specific nail technician"],
+    "signOff": "Warm regards,\nLantern Nail Lounge"
+  },
+  "hiring": "We're looking for licensed nail technicians. Send a short note about your experience and a few photos of your work.",
+  "staff": { "owner": "Hoa", "team": ["Jenny", "Kara"] },
+  "marketing": {
+    "channels": ["instagram", "facebook", "google-business-profile"],
+    "audience": "Professionals, students and event guests in Wrenfield",
+    "highlights": ["Single-use files and buffers", "Open seven days a week", "Hand-painted nail art"],
+    "postingDays": ["mon", "wed", "fri"]
+  }
+}

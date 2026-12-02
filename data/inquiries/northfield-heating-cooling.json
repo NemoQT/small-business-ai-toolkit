@@ -1,0 +1,15 @@
+{
+  "businessId": "northfield-heating-cooling",
+  "fictional": true,
+  "note": "Fictional sample messages. Names are invented first names; contact details use example.com and 555-01xx numbers.",
+  "messages": [
+    { "id": "nf-01", "receivedAt": "2026-12-01T05:48", "channel": "Emergency line voicemail", "from": { "name": "Pat", "contact": "732-555-0172" }, "text": "Our furnace stopped working overnight and the house is at 54 degrees. We have a baby at home. Please send someone as soon as possible. We're at 18 Birch Lane, Wrenfield. My number is 732-555-0172." },
+    { "id": "nf-02", "receivedAt": "2026-11-30T16:20", "channel": "Website form", "from": { "name": "Chris", "contact": "chris.m@example.com" }, "text": "How much do you charge for a furnace tune-up? Also, do you service heat pumps?" },
+    { "id": "nf-03", "receivedAt": "2026-11-30T18:05", "channel": "Email", "from": { "name": "Jamie", "contact": "jamie.t@example.com" }, "text": "We'd like to schedule a free estimate for replacing our 20-year-old AC and furnace. Weekday mornings work best for us." },
+    { "id": "nf-04", "receivedAt": "2026-12-01T07:15", "channel": "Email", "from": { "name": "Robin", "contact": "robin.s@example.com" }, "text": "Your technician was here two weeks ago and the heat still isn't working right. The upstairs rooms are cold. I paid $412 for that repair and I'm not happy. I want this fixed or my money back." },
+    { "id": "nf-05", "receivedAt": "2026-12-01T08:30", "channel": "Phone message", "from": { "name": "Lee", "contact": "732-555-0189" }, "text": "I smell gas near the furnace in the basement. Is that something you handle?" },
+    { "id": "nf-06", "receivedAt": "2026-12-01T08:55", "channel": "Email", "from": { "name": "Sam", "contact": "sam.b@example.com" }, "text": "Need to cancel tomorrow's heat pump tune-up, we're selling the house. Sorry for the short notice." },
+    { "id": "nf-07", "receivedAt": "2026-12-01T09:05", "channel": "Website form", "from": { "name": "Quinn", "contact": "quinn.a@example.com" }, "text": "Do you install smart thermostats? What does that cost, and do you sell the thermostat too?" },
+    { "id": "nf-08", "receivedAt": "2026-12-01T09:15", "channel": "Email", "from": { "name": "Drew", "contact": "drew.h@example.com" }, "text": "I'm a certified HVAC tech with 6 years experience looking for work. Are you hiring?" }
+  ]
+}

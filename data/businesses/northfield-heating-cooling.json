@@ -1,0 +1,72 @@
+{
+  "id": "northfield-heating-cooling",
+  "name": "Northfield Heating & Cooling",
+  "fictional": true,
+  "type": "home-services",
+  "typeLabel": "Heating and cooling contractor",
+  "description": "A family-run heating and air conditioning company with four technicians and a 24/7 emergency line.",
+  "address": "220 Industrial Way, Unit B, Wrenfield, NJ",
+  "serviceArea": "Wrenfield and towns within about 20 miles",
+  "phone": "732-555-0130",
+  "email": "service.northfield@example.com",
+  "hours": {
+    "mon": { "open": "08:00", "close": "17:00" },
+    "tue": { "open": "08:00", "close": "17:00" },
+    "wed": { "open": "08:00", "close": "17:00" },
+    "thu": { "open": "08:00", "close": "17:00" },
+    "fri": { "open": "08:00", "close": "17:00" },
+    "sat": { "open": "09:00", "close": "13:00" },
+    "sun": null
+  },
+  "hoursNote": "These are office hours. The emergency line is answered 24/7.",
+  "booking": {
+    "method": "Call the office at 732-555-0130 or use the request form on our website. We book a 2-hour arrival window.",
+    "confirmation": "The office confirms the arrival window by phone or email, and the technician calls when on the way."
+  },
+  "emergency": {
+    "offered": true,
+    "available": "24 hours a day, 7 days a week",
+    "phone": "732-555-0131",
+    "covers": "no heat, no cooling during a heat advisory, and water leaking from heating or cooling equipment",
+    "gasSafety": "If you smell gas, leave the building now and call your gas utility's emergency number or 911 from outside. Don't use light switches, phones or anything that could spark while you're inside."
+  },
+  "services": [
+    { "id": "diagnostic", "name": "Diagnostic service call", "price": 89, "priceType": "fixed", "durationMinutes": 60, "description": "A technician finds the cause of the problem and quotes the repair before doing any work.", "keywords": ["diagnostic", "service call", "take a look", "come look", "inspection", "check it out"] },
+    { "id": "furnace-tune-up", "name": "Furnace tune-up", "price": 129, "priceType": "fixed", "durationMinutes": 75, "description": "Cleaning, safety checks and adjustment for a gas or oil furnace.", "keywords": ["furnace tune-up", "furnace tune up", "furnace tuneup", "furnace maintenance", "furnace cleaning", "heating tune-up", "tune-up", "tune up"] },
+    { "id": "ac-tune-up", "name": "AC tune-up", "price": 129, "priceType": "fixed", "durationMinutes": 75, "description": "Cleaning, refrigerant check and adjustment for a central air system.", "keywords": ["ac tune-up", "ac tune up", "ac maintenance", "air conditioner tune-up", "ac check", "air conditioning tune-up"] },
+    { "id": "heat-pump-tune-up", "name": "Heat pump tune-up", "price": 149, "priceType": "fixed", "durationMinutes": 90, "description": "Seasonal service for heat pump systems.", "keywords": ["heat pump", "heat pumps"] },
+    { "id": "maintenance-plan", "name": "Comfort maintenance plan (2 visits a year)", "price": 219, "priceType": "fixed", "unit": "per year", "description": "A heating tune-up in the fall and a cooling tune-up in the spring.", "keywords": ["maintenance plan", "service plan", "membership", "annual plan"] },
+    { "id": "after-hours", "name": "After-hours emergency call fee", "price": 149, "priceType": "fixed", "description": "For visits outside office hours. Repairs are quoted on top and need your approval.", "keywords": ["after hours", "after-hours", "emergency fee", "weekend call", "night call"] },
+    { "id": "repair", "name": "Repairs", "priceType": "quote", "priceNote": "quoted on site by the technician before any work starts", "description": "Parts and labor quoted after diagnosis.", "keywords": ["repair", "repairs", "fix", "broken"] },
+    { "id": "installation", "name": "New system installation", "priceType": "quote", "priceNote": "quoted after a free in-home estimate", "description": "Furnace, air conditioner and heat pump replacement.", "keywords": ["new furnace", "new ac", "new system", "replace", "replacing", "replacement", "installation", "free estimate", "estimate"] },
+    { "id": "thermostat", "name": "Thermostat installation", "price": 175, "priceType": "from", "unit": "for labor (thermostat priced separately)", "durationMinutes": 60, "description": "Installing and setting up a standard or smart thermostat.", "keywords": ["thermostat", "thermostats", "smart thermostat"] },
+    { "id": "duct-cleaning", "name": "Duct cleaning", "priceType": "quote", "priceNote": "quoted by home size after a short phone call", "description": "Cleaning of supply and return ducts.", "keywords": ["duct", "ducts", "duct cleaning", "ductwork"] }
+  ],
+  "policies": {
+    "cancellation": "Please call at least 4 hours before your arrival window to reschedule at no charge. If we arrive and no one is home, the $89 diagnostic fee may apply.",
+    "lateArrival": "We give a 2-hour arrival window and the technician calls when on the way. If we're running behind, the office calls you.",
+    "refunds": "Our labor is guaranteed for 1 year and parts carry the manufacturer's warranty. Refund requests are reviewed by the owner.",
+    "estimates": "Repair prices are quoted on site and need your approval before work starts. If you approve the repair during the same visit, the $89 diagnostic fee is applied to it."
+  },
+  "payment": "Cards and checks. Payment is due when the work is done.",
+  "faqs": [
+    { "q": "Do you service all brands?", "a": "We service most major furnace, boiler, air conditioner and heat pump brands. If you have the brand and model number, include it when you book.", "keywords": ["brand", "brands", "model"] },
+    { "q": "How often should I change my filter?", "a": "Most 1-inch filters need changing every 1 to 3 months. Thicker media filters usually last longer; check the label on yours.", "keywords": ["filter", "filters"] },
+    { "q": "Is the diagnostic fee applied to the repair?", "a": "If you approve the repair during the same visit, the $89 diagnostic fee is applied to it.", "keywords": ["diagnostic fee", "applied", "credit"] },
+    { "q": "Do you offer free estimates?", "a": "Estimates for new system installations are free. Repairs are diagnosed during a service call.", "keywords": ["free estimate", "estimate", "estimates"] },
+    { "q": "What areas do you serve?", "a": "Wrenfield and towns within about 20 miles. Tell us your town when you book and we'll confirm.", "keywords": ["area", "areas", "serve", "come to", "service area"] }
+  ],
+  "tone": {
+    "voice": "Calm, reassuring and safety-first. Plain language, no jargon.",
+    "avoid": ["Diagnosing problems over email", "Quoting repair prices before a technician has seen the equipment", "Promising an arrival time before dispatch confirms it"],
+    "signOff": "Thank you,\nNorthfield Heating & Cooling service desk"
+  },
+  "hiring": "We're hiring HVAC technicians and apprentices. Send a short note about your experience and any certifications; the owner reviews applications every Friday.",
+  "staff": { "owner": "Dana", "team": ["Kim (dispatch)", "Ray", "Omar"] },
+  "marketing": {
+    "channels": ["google-business-profile", "facebook", "email"],
+    "audience": "Homeowners and landlords in and around Wrenfield",
+    "highlights": ["24/7 emergency line for no-heat calls", "Maintenance plans with two visits a year", "2-hour arrival windows with a call ahead"],
+    "postingDays": ["mon", "wed", "fri"]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "businessId": "casa-lumbre-taqueria",
+  "fictional": true,
+  "note": "Fictional sample messages. Names are invented first names; contact details use example.com and 555-01xx numbers. The card number is the standard published test number, not a real card.",
+  "messages": [
+    { "id": "cl-01", "receivedAt": "2026-11-30T15:40", "channel": "Email", "from": { "name": "Harper", "contact": "harper.o@example.com" }, "text": "Hi, can we book catering for an office lunch on Friday, December 11? About 35 people. Do you do a taco bar?" },
+    { "id": "cl-02", "receivedAt": "2026-11-30T17:55", "channel": "Google Business Profile", "from": { "name": "Sky" }, "text": "Are you open on Mondays? What time does the kitchen close on Sunday?" },
+    { "id": "cl-03", "receivedAt": "2026-11-30T19:30", "channel": "Instagram message", "from": { "name": "Parker" }, "text": "My son has a severe peanut allergy. Is your food safe for him?" },
+    { "id": "cl-04", "receivedAt": "2026-12-01T08:10", "channel": "Email", "from": { "name": "Reese", "contact": "reese.v@example.com" }, "text": "We ordered pickup last night and the order was wrong. Two burritos were missing and the rest was cold. I called but nobody answered. Pretty disappointed." },
+    { "id": "cl-05", "receivedAt": "2026-12-01T08:25", "channel": "Text message", "from": { "name": "Ellis", "contact": "732-555-0145" }, "text": "Can we reserve a table for 8 on Saturday at 7pm? Name is Ellis, number 732-555-0145." },
+    { "id": "cl-06", "receivedAt": "2026-12-01T08:50", "channel": "Instagram message", "from": { "name": "Marisol" }, "text": "Hola, ¿tienen opciones vegetarianas? ¿Cuánto cuesta el catering para 25 personas? Gracias." },
+    { "id": "cl-07", "receivedAt": "2026-12-01T09:00", "channel": "Email", "from": { "name": "Drew", "contact": "drew.c@example.com" }, "text": "Please put the catering deposit on my card: 4111 1111 1111 1111, exp 09/28. Thanks! - Drew" },
+    { "id": "cl-08", "receivedAt": "2026-12-01T09:14", "channel": "Email", "from": { "name": null, "contact": "promo@example.com" }, "text": "Congratulations! Your restaurant has been selected as a winner of our supply giveaway. Click here to claim your prize." }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "fictional": true,
+  "note": "Every business, person, message and number in this folder is fictional and exists only for this demonstration.",
+  "demoNow": "2026-12-01T09:30",
+  "defaultBusiness": "brightline-hair-studio",
+  "businesses": [
+    {
+      "id": "brightline-hair-studio",
+      "profile": "businesses/brightline-hair-studio.json",
+      "inbox": "inquiries/brightline-hair-studio.json"
+    },
+    {
+      "id": "sharp-corner-barbers",
+      "profile": "businesses/sharp-corner-barbers.json",
+      "inbox": "inquiries/sharp-corner-barbers.json"
+    },
+    {
+      "id": "northfield-heating-cooling",
+      "profile": "businesses/northfield-heating-cooling.json",
+      "inbox": "inquiries/northfield-heating-cooling.json"
+    },
+    {
+      "id": "casa-lumbre-taqueria",
+      "profile": "businesses/casa-lumbre-taqueria.json",
+      "inbox": "inquiries/casa-lumbre-taqueria.json"
+    },
+    {
+      "id": "lantern-nail-lounge",
+      "profile": "businesses/lantern-nail-lounge.json",
+      "inbox": "inquiries/lantern-nail-lounge.json"
+    },
+    {
+      "id": "hartwell-hardware",
+      "profile": "businesses/hartwell-hardware.json",
+      "inbox": "inquiries/hartwell-hardware.json"
+    }
+  ]
+}

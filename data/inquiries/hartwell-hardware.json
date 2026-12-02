@@ -1,0 +1,14 @@
+{
+  "businessId": "hartwell-hardware",
+  "fictional": true,
+  "note": "Fictional sample messages. Names are invented first names; contact details use example.com and 555-01xx numbers.",
+  "messages": [
+    { "id": "hh-01", "receivedAt": "2026-11-30T16:45", "channel": "Google Business Profile", "from": { "name": "Ollie" }, "text": "Do you cut keys? How much per key?" },
+    { "id": "hh-02", "receivedAt": "2026-11-30T18:20", "channel": "Facebook message", "from": { "name": "June" }, "text": "What time do you open on Sunday?" },
+    { "id": "hh-03", "receivedAt": "2026-12-01T07:10", "channel": "Email", "from": { "name": "Rowan", "contact": "rowan.g@example.com" }, "text": "Can you deliver 10 bags of ice melt and a snow shovel to 52 Cedar Court tomorrow morning?" },
+    { "id": "hh-04", "receivedAt": "2026-12-01T07:55", "channel": "Email", "from": { "name": "Blake", "contact": "blake.y@example.com" }, "text": "I returned a cordless drill last week and still haven't seen the refund on my card. It's been 9 days." },
+    { "id": "hh-05", "receivedAt": "2026-12-01T08:35", "channel": "Facebook message", "from": { "name": "Tatum" }, "text": "Do you have a carpet cleaner to rent this weekend?" },
+    { "id": "hh-06", "receivedAt": "2026-12-01T08:50", "channel": "Phone message", "from": { "name": "Frankie", "contact": "732-555-0112" }, "text": "My snow blower won't start after sitting all year. Could you tune it up, and how long does that take?" },
+    { "id": "hh-07", "receivedAt": "2026-12-01T09:08", "channel": "Email", "from": { "name": null, "contact": "sales@example.com" }, "text": "We are a leading supplier of LED bulbs at wholesale prices. Kindly reply with your purchasing manager's email." }
+  ]
+}

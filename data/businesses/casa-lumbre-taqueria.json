@@ -1,0 +1,67 @@
+{
+  "id": "casa-lumbre-taqueria",
+  "name": "Casa Lumbre Taqueria",
+  "fictional": true,
+  "type": "restaurant",
+  "typeLabel": "Restaurant",
+  "description": "A 40-seat taqueria with counter service, pickup orders and catering for groups.",
+  "address": "88 Market Street, Wrenfield, NJ",
+  "serviceArea": "dine-in, pickup and catering within Wrenfield",
+  "phone": "732-555-0140",
+  "email": "casalumbre@example.com",
+  "hours": {
+    "mon": null,
+    "tue": { "open": "11:00", "close": "21:00" },
+    "wed": { "open": "11:00", "close": "21:00" },
+    "thu": { "open": "11:00", "close": "21:00" },
+    "fri": { "open": "11:00", "close": "22:00" },
+    "sat": { "open": "11:00", "close": "22:00" },
+    "sun": { "open": "12:00", "close": "20:00" }
+  },
+  "hoursNote": "The kitchen takes its last orders 30 minutes before closing.",
+  "booking": {
+    "method": "Call us at 732-555-0140 to reserve a table for 6 or more or to order pickup. For catering, call or email and we'll check the date with our kitchen manager.",
+    "confirmation": "We confirm reservations by phone, and catering orders in writing once the kitchen manager has checked the date."
+  },
+  "emergency": { "offered": false },
+  "services": [
+    { "id": "taco-plate", "name": "Taco plate (3 tacos with rice and beans)", "price": 13, "priceType": "fixed", "description": "Three tacos with your choice of filling.", "keywords": ["taco plate", "tacos", "taco"] },
+    { "id": "burrito", "name": "Burrito", "price": 13, "priceType": "fixed", "description": "Flour tortilla, rice, beans, salsa and your choice of filling.", "keywords": ["burrito", "burritos"] },
+    { "id": "quesadilla", "name": "Quesadilla", "price": 11, "priceType": "fixed", "description": "Griddled tortilla with cheese and your choice of filling.", "keywords": ["quesadilla", "quesadillas"] },
+    { "id": "rice-bowl", "name": "Rice bowl", "price": 13, "priceType": "fixed", "description": "Rice, beans, salsa, lettuce and your choice of filling.", "keywords": ["bowl", "rice bowl", "bowls"] },
+    { "id": "kids-meal", "name": "Kids quesadilla meal", "price": 7, "priceType": "fixed", "description": "Cheese quesadilla with rice and a drink, for kids 10 and under.", "keywords": ["kids meal", "kids menu", "kids"] },
+    { "id": "churros", "name": "Churros", "price": 6, "priceType": "fixed", "description": "Four churros with chocolate sauce.", "keywords": ["churro", "churros", "dessert"] },
+    { "id": "horchata", "name": "Horchata", "price": 4, "priceType": "fixed", "description": "House-made rice drink with cinnamon.", "keywords": ["horchata", "drinks", "drink"] },
+    { "id": "catering", "name": "Catering taco bar", "price": 16, "priceType": "from", "unit": "per person (20 guests minimum)", "description": "Build-your-own taco bar with two fillings, rice, beans, salsas and tortillas.", "keywords": ["catering", "cater", "taco bar", "office lunch", "party", "event"] },
+    { "id": "party-trays", "name": "Party trays", "priceType": "quote", "priceNote": "set by tray size; call for a quote", "description": "Trays of tacos, quesadillas or rice and beans for pickup.", "keywords": ["tray", "trays", "party tray", "party trays"] }
+  ],
+  "policies": {
+    "cancellation": "Catering orders can be changed or cancelled up to 72 hours before the event. Later cancellations may be charged 50% of the order.",
+    "lateArrival": "We hold reservations for 15 minutes.",
+    "refunds": "If something in your order is wrong, tell us within 24 hours and we'll replace that item or refund it.",
+    "reservations": "We take reservations for parties of 6 or more by phone. Smaller groups are first come, first served.",
+    "allergens": "Our kitchen uses dairy, wheat, soy, eggs and sesame. We can't guarantee any dish is free of allergens, so please tell us about allergies when you order."
+  },
+  "payment": "Cards, tap-to-pay and cash.",
+  "faqs": [
+    { "q": "Do you have vegetarian options?", "a": "Every taco, burrito, bowl and quesadilla can be made with our grilled vegetable or bean filling.", "keywords": ["vegetarian", "veggie", "vegan", "meatless"] },
+    { "q": "Are your corn tortillas gluten-free?", "a": "Our corn tortillas are made without wheat, but they're cooked in a shared kitchen, so we can't guarantee they're gluten-free.", "keywords": ["gluten", "gluten-free", "celiac"] },
+    { "q": "Can you handle food allergies?", "a": "Our kitchen uses dairy, wheat, soy, eggs and sesame, and we can't guarantee any dish is free of allergens. Please tell us about allergies when you order so a manager can talk you through the options.", "keywords": ["allergy", "allergies", "allergic", "peanut", "nut", "nuts"] },
+    { "q": "Do you deliver?", "a": "We don't run our own delivery. You can call in a pickup order and we'll have it ready at the counter.", "keywords": ["deliver", "delivery"] },
+    { "q": "Where do I park?", "a": "There's a public lot behind Market Street, about a one-minute walk away.", "keywords": ["park", "parking"] },
+    { "q": "Do you speak Spanish?", "a": "Several of our team speak Spanish, so feel free to call and ask for help in Spanish.", "keywords": ["spanish", "espanol", "español"] }
+  ],
+  "tone": {
+    "voice": "Warm, friendly and welcoming. Short sentences.",
+    "avoid": ["Health claims about food", "Promising that any dish is allergen-free", "Confirming catering dates before the kitchen manager checks the calendar"],
+    "signOff": "Gracias,\nThe Casa Lumbre Taqueria team"
+  },
+  "hiring": "We hire line cooks and front-of-house staff. Stop by between 2 and 4 PM, Tuesday to Thursday, or send a short note about your experience.",
+  "staff": { "owner": "Lucía", "team": ["Esteban (kitchen manager)", "Ana"] },
+  "marketing": {
+    "channels": ["instagram", "facebook", "google-business-profile", "email"],
+    "audience": "Local families, office workers and event planners in Wrenfield",
+    "highlights": ["Tortillas pressed in-house every day", "Catering for groups of 20 or more", "Open Sundays from noon"],
+    "postingDays": ["tue", "thu", "fri"]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "brightline-hair-studio",
+  "name": "Brightline Hair Studio",
+  "fictional": true,
+  "type": "hair-salon",
+  "typeLabel": "Hair salon",
+  "description": "A six-chair neighborhood hair salon known for color work and evening appointments.",
+  "address": "41 Elm Street, Suite 2, Wrenfield, NJ",
+  "serviceArea": "in-salon only",
+  "phone": "732-555-0110",
+  "email": "brightline@example.com",
+  "hours": {
+    "mon": null,
+    "tue": { "open": "10:00", "close": "19:00" },
+    "wed": { "open": "10:00", "close": "19:00" },
+    "thu": { "open": "10:00", "close": "20:00" },
+    "fri": { "open": "10:00", "close": "19:00" },
+    "sat": { "open": "09:00", "close": "17:00" },
+    "sun": null
+  },
+  "hoursNote": "Thursday evenings run until 8:00 PM for after-work appointments.",
+  "booking": {
+    "method": "Book online through the booking link on our website, or call us at 732-555-0110 during opening hours.",
+    "confirmation": "A team member confirms every appointment by text or email."
+  },
+  "emergency": { "offered": false },
+  "services": [
+    { "id": "womens-haircut", "name": "Women's haircut", "price": 65, "priceType": "from", "durationMinutes": 60, "description": "Consultation, wash, cut and simple style.", "keywords": ["womens haircut", "womens cut", "haircut", "hair cut", "trim", "cut and style"] },
+    { "id": "mens-haircut", "name": "Men's haircut", "price": 40, "priceType": "fixed", "durationMinutes": 45, "description": "Consultation, wash and cut.", "keywords": ["mens haircut", "mens cut", "haircut for my husband", "haircut for my boyfriend"] },
+    { "id": "kids-haircut", "name": "Children's haircut (12 and under)", "price": 30, "priceType": "fixed", "durationMinutes": 30, "description": "A relaxed cut for kids 12 and under.", "keywords": ["kids haircut", "kids cut", "childrens haircut", "haircut for my son", "haircut for my daughter", "haircut for my kid"] },
+    { "id": "blowout", "name": "Blowout", "price": 45, "priceType": "fixed", "durationMinutes": 45, "description": "Wash and a smooth, long-lasting blow-dry.", "keywords": ["blowout", "blow out", "blow dry", "blow-dry"] },
+    { "id": "single-process-color", "name": "Single-process color", "price": 95, "priceType": "from", "durationMinutes": 90, "description": "One all-over color, including root touch-ups and gray coverage.", "keywords": ["color", "colour", "root touch up", "root touch-up", "roots", "dye", "gray coverage", "grey coverage"] },
+    { "id": "partial-highlights", "name": "Partial highlights", "price": 140, "priceType": "from", "durationMinutes": 120, "description": "Foil highlights around the face and top section.", "keywords": ["partial highlights", "highlights", "foils", "babylights"] },
+    { "id": "full-highlights", "name": "Full highlights", "price": 190, "priceType": "from", "durationMinutes": 150, "description": "Foil highlights through the whole head.", "keywords": ["full highlights", "full head of highlights"] },
+    { "id": "balayage", "name": "Balayage", "price": 220, "priceType": "from", "durationMinutes": 180, "description": "Hand-painted, soft-grow-out color. Price depends on length and thickness.", "keywords": ["balayage", "ombre", "lived in color", "lived-in color"] },
+    { "id": "deep-conditioning", "name": "Deep-conditioning treatment", "price": 35, "priceType": "fixed", "durationMinutes": 20, "description": "A moisture treatment that can be added to any service.", "keywords": ["deep conditioning", "conditioning treatment", "hair mask", "treatment"] },
+    { "id": "gloss", "name": "Gloss or toner", "price": 55, "priceType": "fixed", "durationMinutes": 30, "description": "Refreshes shine and tone between color appointments.", "keywords": ["gloss", "toner", "brassy"] },
+    { "id": "event-styling", "name": "Bridal and event styling", "priceType": "quote", "priceNote": "quoted after a free consultation", "durationMinutes": 60, "description": "Updos and styling for weddings, proms and events.", "keywords": ["bridal", "bride", "wedding", "updo", "prom", "bridesmaid", "event styling"] }
+  ],
+  "policies": {
+    "cancellation": "Please give at least 24 hours' notice to cancel or reschedule. Cancellations with less than 24 hours' notice, and missed appointments, may be charged 50% of the booked service.",
+    "lateArrival": "If you're more than 15 minutes late, we may need to shorten your service or move you to a later time so the next client isn't kept waiting.",
+    "refunds": "Services aren't refundable. If you're not happy with your result, tell us within 7 days and we'll book a complimentary adjustment.",
+    "deposits": "Color services priced from $150 and up need a $25 deposit when booking. The deposit comes off your final bill."
+  },
+  "payment": "We accept cards, tap-to-pay and cash. We don't accept checks.",
+  "faqs": [
+    { "q": "Do I need a patch test before color?", "a": "For your first color service with us, we recommend a quick patch test at least 48 hours before. It's free and takes about 5 minutes.", "keywords": ["patch test", "allergy test", "sensitive scalp", "reaction"] },
+    { "q": "Where can I park?", "a": "There's free parking in the lot behind the building, plus street parking on Elm Street.", "keywords": ["park", "parking"] },
+    { "q": "Do you sell gift cards?", "a": "Gift cards are available in any amount at the front desk or by phone.", "keywords": ["gift card", "gift cards", "gift certificate"] },
+    { "q": "Do you take walk-ins?", "a": "We're appointment-based, but we fit in walk-ins when a stylist is free. Calling ahead is the best way to check.", "keywords": ["walk in", "walk-in", "walk-ins", "walkin"] },
+    { "q": "Do you cut children's hair?", "a": "We cut children's hair too: a children's haircut (12 and under) is $30.", "keywords": ["kids", "children", "child"] }
+  ],
+  "tone": {
+    "voice": "Warm, upbeat and concise. Use first names when we have them.",
+    "avoid": ["Slang and emojis", "Promising a specific stylist or time before it is confirmed", "Commenting on anyone's hair or appearance"],
+    "signOff": "Warmly,\nThe Brightline Hair Studio team"
+  },
+  "hiring": "We're always glad to hear from licensed stylists. Send a short note about your experience and a few photos of your work; the owner reviews applications every Monday.",
+  "staff": { "owner": "Renata", "team": ["Maya", "Theo", "Priya"] },
+  "marketing": {
+    "channels": ["instagram", "facebook", "google-business-profile", "email"],
+    "audience": "Busy professionals and families in and around Wrenfield",
+    "highlights": ["Color specialists on the team", "Free patch tests before a first color service", "Thursday appointments until 8 PM"],
+    "postingDays": ["tue", "thu", "sat"]
+  }
+}
